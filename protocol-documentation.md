@@ -8,6 +8,6 @@
 ### User: Issue
 
 
-### User / Contract: Redeem
+### User / Issuer: Redeem
 
 ### Issuer: Replace
